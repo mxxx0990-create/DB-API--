@@ -1,0 +1,39 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.contaner {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to bottom right, #e0f2fe, #dcfce7, #fef3c7);
+    padding: 16px;
+}
+
+.div2 {
+    background: rgba(255, 255, 255, 0.4);
+    /* backdrop-filter: blur(12px); */
+    border-radius: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    width: 100%;
+    max-width: 448px;
+}
+
+.div3{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.div4{
+    background: white;
+    border-radius: 999px;
+    display: flex;
+    padding: 4px;
+}
